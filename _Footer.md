@@ -1,0 +1,1 @@
+Enhanced Server Sorter by Olivier D. (olivierdti) and the Pelican Plugins Community · BlockStorm fork · [GNU GPL v3.0](https://github.com/BlockStormHU/pelican-enhanced-server-sorter-fork/blob/main/LICENSE) · [BlockStormHU/pelican-enhanced-server-sorter-fork](https://github.com/BlockStormHU/pelican-enhanced-server-sorter-fork)
